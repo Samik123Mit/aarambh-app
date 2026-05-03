@@ -78,3 +78,45 @@ Or paste your key directly in the app's Copilot Settings panel (⚙).
 ---
 
 ## 🧠 Engine Logic
+Academic Strength  = CGPA/10 × 40  +  NormalisedTestScore × 40  +  WorkExp × 4
+Financial Strength = IncomeBand(35) + CoBorrower(30) + LoanToIncomeRatio(35)
+Admit Probability  = CGPABaseTable + TestBoost(GRE/GMAT/IELTS/CAT) + ExpBoost
+ROI Break-even     = TotalCostINR ÷ AnnualSalaryINR
+EMI                = P × r × (1+r)ⁿ ÷ ((1+r)ⁿ − 1)
+Decision Score     = 0.4 × Admit%  +  0.4 × ROIScore  −  0.2 × RiskScore
+
+---
+
+## 🏗 Tech Stack
+
+- **Next.js 14** (App Router)
+- **Tailwind CSS**
+- **Recharts** (Line, Bar, Radar charts)
+- **jsPDF + html2canvas** (PDF export)
+- **Anthropic SDK** (optional AI Copilot)
+
+---
+
+## 📁 Project Structure
+aarambh-app/
+├── app/
+│   ├── api/copilot/route.ts    # Anthropic API proxy
+│   ├── layout.tsx
+│   ├── page.tsx                # SPA controller
+│   └── globals.css
+├── components/
+│   ├── Onboarding.tsx          # 4-step form
+│   ├── ProfileCard.tsx         # Scores + insights
+│   ├── StrategyDashboard.tsx   # Table + radar
+│   ├── ROIAnalysis.tsx         # ROI chart + LoanFit
+│   ├── WhatIfSimulator.tsx     # Live sliders
+│   ├── JourneyTimeline.tsx     # Timeline + PDF
+│   └── AICopilot.tsx           # Hybrid chat
+└── lib/
+├── types.ts
+├── engines.ts              # All formulas
+└── copilotResponses.ts     # Offline responses
+
+---
+
+*Built with ❤️ for Poonawalla Fincorp · TenzorX 2026 National AI Hackathon*
