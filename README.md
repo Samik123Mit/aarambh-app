@@ -2,7 +2,7 @@
 
 > **From aspiration to admission to funding. One AI-native OS for every Indian student.**
 
-[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-black?style=flat-square)](https://aarambh-app.vercel.app)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-black?style=flat-square)](https://aarambh-os.vercel.app/)
 [![Built for](https://img.shields.io/badge/Built%20for-Poonawalla%20Fincorp-blue?style=flat-square)]()
 [![TenzorX 2026](https://img.shields.io/badge/TenzorX-2026%20National%20AI%20Hackathon-orange?style=flat-square)]()
 
