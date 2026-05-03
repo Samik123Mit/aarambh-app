@@ -1,107 +1,80 @@
-# Aarambh – AI Student Decision OS
+# आरम्भ Aarambh — AI Student Decision OS
 
 > **From aspiration to admission to funding. One AI-native OS for every Indian student.**
 
-Built for **Poonawalla Fincorp · TenzorX 2026 National AI Hackathon**  
-Team: **The Innovators** — Samiksha Mitra & Rupangkan Mazumdar, IIT Guwahati
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-Vercel-black?style=flat-square)](https://aarambh-app.vercel.app)
+[![Built for](https://img.shields.io/badge/Built%20for-Poonawalla%20Fincorp-blue?style=flat-square)]()
+[![TenzorX 2026](https://img.shields.io/badge/TenzorX-2026%20National%20AI%20Hackathon-orange?style=flat-square)]()
+
+**Team:** The Innovators — Samiksha Mitra & Rupangkan Mazumdar  
+**College:** Indian Institute of Technology, Guwahati
 
 ---
 
-## Quick Start
+## 🚀 Run Locally (60 seconds)
 
 ```bash
-# 1. Install dependencies
+git clone https://github.com/YOUR_USERNAME/aarambh-app.git
+cd aarambh-app
 npm install
-
-# 2. (Optional) Set up Anthropic API for AI Copilot
-cp .env.local.example .env.local
-# Edit .env.local and add your ANTHROPIC_API_KEY
-
-# 3. Run locally
 npm run dev
-
-# 4. Open browser
-open http://localhost:3000
 ```
 
-**The app works 100% offline without an API key.**  
-API key only needed for the optional AI-Enhanced Copilot mode.
+Open → **http://localhost:3000**
+
+> The app works **100% offline** — no API key needed.  
+> Optional: Add Anthropic API key for AI-Enhanced Copilot.
 
 ---
 
-## Tech Stack
+## 🎯 What is Aarambh?
 
-- **Next.js 14** (App Router)
-- **Tailwind CSS** (utility-first styling)
-- **Recharts** (interactive charts)
-- **jsPDF + html2canvas** (PDF export)
-- **Anthropic SDK** (optional AI Copilot)
+The average Indian higher-ed aspirant uses **11 disconnected tools** across 
+discovery, test prep, application, visa, and finance — then meets a loan agent 
+at the very end. Trust collapses at the last mile.
+
+**Aarambh collapses all 11 tools into one AI-native experience.**  
+The loan surfaces as a natural next step — never a cold pitch.
 
 ---
 
-## Features
+## ✨ Features
 
-| Feature | Status |
+| Feature | Description |
 |---|---|
-| 4-step smart onboarding | ✅ |
-| Academic / Financial / Risk scoring | ✅ |
-| Admit probability engine (tier-based) | ✅ |
-| ROI Oracle with break-even chart | ✅ |
-| LoanFit engine (EMI formula) | ✅ |
-| Strategy comparison table | ✅ |
-| Trade-off radar visualization | ✅ |
-| What-If simulator (debounced) | ✅ |
-| Journey timeline | ✅ |
-| AI Copilot (offline + API hybrid) | ✅ |
-| PDF export ("Download My Plan") | ✅ |
-| Profile insights + improvement tips | ✅ |
+| **Smart Onboarding** | 4-step form: CGPA, test scores, income, goals |
+| **Profile Intelligence** | Academic (0-100) · Financial (0-100) · Risk (0-100) |
+| **Admit Probability** | Rule-based engine: Stretch / Match / Safe per tier |
+| **ROI Oracle** | Salary vs. cost curves, break-even calculator, chart |
+| **LoanFit Engine** | EMI formula, loan eligibility, risk band |
+| **Strategy Engine** | Decision Score = 0.4×Admit + 0.4×ROI − 0.2×Risk |
+| **Trade-off Radar** | Visual comparison across 5 paths |
+| **What-If Simulator** | Live debounced sliders updating all 6 engines |
+| **Explainability** | Contextual insights + improvement suggestions |
+| **Journey Timeline** | 7-stage visual roadmap |
+| **AI Copilot** | Hybrid offline + Anthropic API, toggle anytime |
+| **PDF Export** | One-click "Download My Plan" |
 
 ---
 
-## Countries Supported
+## 🌍 Countries & Courses
 
-USA · UK · Canada · Germany · Australia · India
-
-## Courses Supported
-
-MS CS · MS Data Science/AI · MS Finance · MBA · MS Engineering · MBBS · Law · BBA · Design · Other
+**Countries:** USA · UK · Canada · Germany · Australia · India  
+**Courses:** MS CS · MS Data Science/AI · MS Finance · MBA · MS Engineering · 
+MBBS · Law · BBA · Design · Other
 
 ---
 
-## Deploying to Vercel
+## 🔑 Optional: AI-Enhanced Copilot
 
 ```bash
-npx vercel
+cp .env.local.example .env.local
+# Add: ANTHROPIC_API_KEY=sk-ant-...
 ```
 
-Add `ANTHROPIC_API_KEY` as an environment variable in Vercel dashboard for AI Copilot support.
+Or paste your key directly in the app's Copilot Settings panel (⚙).  
+**System works fully offline without a key.**
 
 ---
 
-## Project Structure
-
-```
-aarambh-app/
-├── app/
-│   ├── api/copilot/route.ts    # Anthropic API proxy
-│   ├── layout.tsx               # Root layout
-│   ├── page.tsx                 # SPA controller
-│   └── globals.css
-├── components/
-│   ├── Onboarding.tsx           # 4-step form
-│   ├── ProfileCard.tsx          # Scores + insights
-│   ├── StrategyDashboard.tsx    # Strategy table + radar
-│   ├── ROIAnalysis.tsx          # ROI chart + LoanFit
-│   ├── WhatIfSimulator.tsx      # Live sliders
-│   ├── JourneyTimeline.tsx      # Timeline + PDF export
-│   └── AICopilot.tsx            # Chat copilot
-├── lib/
-│   ├── types.ts                 # TypeScript interfaces
-│   ├── engines.ts               # All calculation logic
-│   └── copilotResponses.ts      # Offline copilot logic
-└── .env.local.example
-```
-
----
-
-*Built with ❤️ for Poonawalla Fincorp · TenzorX 2026*
+## 🧠 Engine Logic
